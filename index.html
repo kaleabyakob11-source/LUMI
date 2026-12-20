@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="LUMI — a minimal personal AI companion prototype.">
+  <title>LUMI — AI Companion</title>
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="LUMI home">
+        <span class="brand-mark"></span><span>LUMI</span>
+        <span class="version">1.0 / PROTOTYPE</span>
+      </a>
+      <span class="connection"><i></i> LOCAL EXPERIENCE</span>
+    </header>
+
+    <section class="stage" aria-label="LUMI companion">
+      <div class="ambient ambient-one"></div>
+      <div class="ambient ambient-two"></div>
+      <div class="companion-wrap">
+        <div class="halo"></div>
+        <button class="companion" id="companion" aria-label="Interact with LUMI">
+          <div class="face">
+            <div class="eye eye-left"><div class="iris"><div class="shine"></div></div></div>
+            <div class="eye eye-right"><div class="iris"><div class="shine"></div></div></div>
+          </div>
+        </button>
+        <div class="ground-glow"></div>
+      </div>
+      <div class="greeting">
+        <p class="eyebrow">YOUR LITTLE COMPANION</p>
+        <h1 id="status-title">Here with you.</h1>
+        <p id="status-copy">LUMI is quietly paying attention.</p>
+      </div>
+      <div class="hint">TAP LUMI TO SAY HELLO</div>
+    </section>
+
+    <section class="controls" aria-label="Companion controls">
+      <div class="control-heading">
+        <div><p class="eyebrow">COMPANION STATE</p><h2>Make LUMI feel something.</h2></div>
+        <span class="state-pill" id="state-pill"><span></span> IDLE</span>
+      </div>
+      <div class="button-row">
+        <button class="action active" data-state="idle"><span class="symbol">◌</span> Auto / Idle</button>
+        <button class="action" data-state="curious"><span class="symbol">✳</span> Curious</button>
+        <button class="action" data-state="sleep"><span class="symbol">☾</span> Sleep</button>
+        <button class="action" data-state="wake"><span class="symbol">↗</span> Wake up</button>
+      </div>
+      <p class="note">A small visual prototype. Camera, voice and AI features are not connected yet.</p>
+    </section>
+
+    <footer><span>MADE FOR A MORE HUMAN KIND OF TECHNOLOGY</span><span>© 2026 LUMI PROJECT</span></footer>
+  </main>
+  <script src="src/lumi.js"></script>
+</body>
+</html>
